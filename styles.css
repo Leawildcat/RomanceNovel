@@ -46,6 +46,23 @@ a:visited {
   color: var(--link-visited);
 }
 
+.wrap {
+    /*floating left cover layout*/
+    display: grid;
+    grid-template-areas:
+        'cover chapters';
+    grid-template-columns: 1fr 1fr;
+    margin: 0.25vh 0.25vw;
+}
+
+.cover {
+    grid-area: cover;
+}
+
+.chapters {
+    grid-area: chapters;
+}
+
 ol {
   width: 60%;
   margin-left: 10rem;
